@@ -1,0 +1,22 @@
+sitemap machines label="Industrial Monitoring System"
+{
+
+    Frame label="Machine Temperatures"
+    {
+        Text item=Machine1_Temperature
+        Text item=Machine2_Temperature
+        Text item=Machine3_Temperature
+        Text item=Machine4_Temperature
+        Text item=Machine5_Temperature
+    }
+
+    Frame label="Anomaly Detection"
+    {
+        Text item=Machine1_Status
+        Text item=Machine2_Status
+        Text item=Machine3_Status
+        Text item=Machine4_Status
+        Text item=Machine5_Status
+    }
+
+}

@@ -1,0 +1,35 @@
+rule "Machine anomaly detection"
+when
+    Item Machine1_Temperature changed or
+    Item Machine2_Temperature changed or
+    Item Machine3_Temperature changed or
+    Item Machine4_Temperature changed or
+    Item Machine5_Temperature changed
+then
+
+    if((Machine1_Temperature.state as Number) > 80)
+        Machine1_Status.postUpdate("OVERHEATING")
+    else
+        Machine1_Status.postUpdate("OK")
+
+    if((Machine2_Temperature.state as Number) > 80)
+        Machine2_Status.postUpdate("OVERHEATING")
+    else
+        Machine2_Status.postUpdate("OK")
+
+    if((Machine3_Temperature.state as Number) > 80)
+        Machine3_Status.postUpdate("OVERHEATING")
+    else
+        Machine3_Status.postUpdate("OK")
+
+    if((Machine4_Temperature.state as Number) > 80)
+        Machine4_Status.postUpdate("OVERHEATING")
+    else
+        Machine4_Status.postUpdate("OK")
+
+    if((Machine5_Temperature.state as Number) > 80)
+        Machine5_Status.postUpdate("OVERHEATING")
+    else
+        Machine5_Status.postUpdate("OK")
+
+end

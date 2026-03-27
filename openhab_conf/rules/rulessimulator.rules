@@ -1,0 +1,12 @@
+rule "Simulate machine temperatures"
+when
+    Time cron "0/5 * * * * ?"   // каждые 5 секунд
+then
+
+    Machine1_Temperature.postUpdate(50 + (Math::random * 40))
+    Machine2_Temperature.postUpdate(45 + (Math::random * 35))
+    Machine3_Temperature.postUpdate(40 + (Math::random * 30))
+    Machine4_Temperature.postUpdate(55 + (Math::random * 25))
+    Machine5_Temperature.postUpdate(60 + (Math::random * 30))
+
+end

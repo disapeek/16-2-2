@@ -1,0 +1,11 @@
+Number Machine1_Temperature "Machine 1 Temperature [%.1f °C]"
+Number Machine2_Temperature "Machine 2 Temperature [%.1f °C]"
+Number Machine3_Temperature "Machine 3 Temperature [%.1f °C]"
+Number Machine4_Temperature "Machine 4 Temperature [%.1f °C]"
+Number Machine5_Temperature "Machine 5 Temperature [%.1f °C]"
+
+String Machine1_Status "Machine 1 Status"
+String Machine2_Status "Machine 2 Status"
+String Machine3_Status "Machine 3 Status"
+String Machine4_Status "Machine 4 Status"
+String Machine5_Status "Machine 5 Status"
